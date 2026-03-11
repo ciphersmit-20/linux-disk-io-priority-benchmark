@@ -1,0 +1,8 @@
+[critical]
+rw=randread
+bs=4k
+size=256M
+numjobs=1
+runtime=30
+time_based
+filename=testfile

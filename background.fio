@@ -1,0 +1,9 @@
+[background]
+rw=randwrite
+bs=4k
+size=256M
+numjobs=3
+runtime=30
+time_based
+filename=testfile
+
